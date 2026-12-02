@@ -2061,3 +2061,12 @@
 [2026-12-01 06:15 UTC]   OK IDEA PIN [Morning Routines for Weight Loss]: Cortisol Belly Fat: How to Tell If That's You
 [2026-12-01 06:15 UTC]   OK IDEA PIN [Weight Loss for Women Over 40]: Foods That Destroy Your Morning Metabolism
 [2026-12-01 06:16 UTC] === Done: 5 published | 0 errors ===
+[2026-12-02 03:46 UTC] UTC 3h46 -> next unpublished slot: 08h
+[2026-12-02 03:46 UTC] === Pinterest Auto-Publisher 2026-12-02 08h ===
+[2026-12-02 03:46 UTC]   [1] ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2026-12-02 03:46 UTC]   [2] ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2026-12-02 03:46 UTC]   [3] ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2026-12-02 03:46 UTC]   IDEA PIN ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2026-12-02 03:46 UTC]   IDEA PIN ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2026-12-02 03:46 UTC] WARNING: 0 pins published, slot NOT marked as done (will retry)
+[2026-12-02 03:46 UTC] === Done: 0 published | 5 errors ===
