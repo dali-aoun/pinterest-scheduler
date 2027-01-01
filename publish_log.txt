@@ -2515,3 +2515,12 @@
 [2026-12-31 21:38 UTC]   OK IDEA PIN [Morning Coffee Ritual for Women 40+]: Week-by-Week Java Burn Results
 [2026-12-31 21:38 UTC]   OK IDEA PIN [Java Burn Reviews & Results]: The 6 Ingredients in Java Burn
 [2026-12-31 21:38 UTC] === Done: 5 published | 0 errors ===
+[2027-01-01 15:28 UTC] UTC 15h28 -> next unpublished slot: 08h
+[2027-01-01 15:28 UTC] === Pinterest Auto-Publisher 2027-01-01 08h ===
+[2027-01-01 15:28 UTC]   [1] ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2027-01-01 15:28 UTC]   [2] ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2027-01-01 15:28 UTC]   [3] ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2027-01-01 15:28 UTC]   IDEA PIN ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2027-01-01 15:29 UTC]   IDEA PIN ERROR 401: {'code': 2, 'message': 'Authentication failed.', 'status': 'failure'}
+[2027-01-01 15:29 UTC] WARNING: 0 pins published, slot NOT marked as done (will retry)
+[2027-01-01 15:29 UTC] === Done: 0 published | 5 errors ===
